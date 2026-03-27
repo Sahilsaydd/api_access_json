@@ -1,0 +1,127 @@
+/* Page Title */
+.title {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 28px;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* Container */
+.table-container {
+  width: 80%;
+  margin: auto;
+  overflow-x: auto;
+}
+
+/* Table */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header */
+.styled-table thead {
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  color: white;
+}
+
+.styled-table th {
+  padding: 12px;
+  text-align: left;
+}
+
+/* Rows */
+.styled-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Zebra Effect */
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover Effect */
+.styled-table tbody tr:hover {
+  background-color: #f1f7ff;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .styled-table th,
+  .styled-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+
+/* Form Card */
+.form-card {
+  width: 320px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title */
+.form-title {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 22px;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 12px;
+}
+
+/* Inputs */
+.form-group input {
+  width: 90%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus Effect */
+.form-group input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* Button */
+.submit-btn {
+  width: 95%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.submit-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Disabled (optional if you add validation) */
+.submit-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
